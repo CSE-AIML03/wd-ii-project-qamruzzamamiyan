@@ -1,0 +1,85 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#eaeded;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#131921;
+padding:15px 40px;
+color:white;
+}
+
+.navbar input{
+width:45%;
+padding:10px;
+border:none;
+border-radius:5px;
+}
+
+.cart{
+font-size:20px;
+}
+
+.hero{
+height:350px;
+background:url("https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a");
+background-size:cover;
+background-position:center;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+color:white;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+padding:40px;
+}
+
+.product{
+background:white;
+padding:20px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+.product img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.product button{
+margin-top:15px;
+padding:10px 20px;
+background:#f0c14b;
+border:none;
+cursor:pointer;
+border-radius:5px;
+font-weight:bold;
+}
+
+.product button:hover{
+background:#ddb347;
+}
+
+footer{
+background:#131921;
+color:white;
+text-align:center;
+padding:25px;
+margin-top:30px;
+}
